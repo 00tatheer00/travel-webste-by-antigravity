@@ -1,6 +1,6 @@
 /* ==========================================================================
    TRAVELORA - PROFESSIONAL TRAVEL AGENCY WEBSITE STYLESHEET
-   Design Reference: Pixel-perfect Implementation
+   100% Mobile, Tablet & Desktop Responsive
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
@@ -61,6 +61,12 @@
     box-sizing: border-box;
 }
 
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -70,7 +76,6 @@ body {
     color: var(--text-dark);
     background-color: #FFFFFF;
     line-height: 1.6;
-    overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
 }
 
@@ -97,6 +102,7 @@ button, input, select {
 
 /* Container */
 .container {
+    width: 100%;
     max-width: 1240px;
     margin: 0 auto;
     padding: 0 24px;
@@ -105,6 +111,7 @@ button, input, select {
 /* Section Common Styles */
 section {
     position: relative;
+    width: 100%;
 }
 
 .section-header {
@@ -112,6 +119,8 @@ section {
     align-items: center;
     justify-content: space-between;
     margin-bottom: 28px;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 .section-title {
@@ -155,6 +164,7 @@ section {
     border: none;
     cursor: pointer;
     transition: var(--transition);
+    white-space: nowrap;
 }
 
 .btn-primary {
@@ -228,6 +238,7 @@ section {
     align-items: center;
     gap: 8px;
     letter-spacing: 0.2px;
+    white-space: nowrap;
 }
 
 .promo-item i {
@@ -274,6 +285,7 @@ section {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
 }
 
 .logo-plane {
@@ -319,7 +331,7 @@ section {
 .nav-list {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 24px;
 }
 
 .nav-link {
@@ -328,6 +340,7 @@ section {
     color: var(--text-dark);
     position: relative;
     padding: 6px 0;
+    white-space: nowrap;
 }
 
 .nav-link:hover {
@@ -354,7 +367,7 @@ section {
 .nav-actions {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 12px;
 }
 
 .icon-btn {
@@ -371,6 +384,7 @@ section {
     align-items: center;
     justify-content: center;
     transition: var(--transition);
+    flex-shrink: 0;
 }
 
 .icon-btn:hover {
@@ -439,7 +453,7 @@ section {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(90deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.75) 45%, rgba(255, 255, 255, 0.1) 100%);
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.78) 50%, rgba(255, 255, 255, 0.25) 100%);
     z-index: 1;
 }
 
@@ -510,6 +524,7 @@ section {
     align-items: center;
     gap: 16px;
     margin-bottom: 36px;
+    flex-wrap: wrap;
 }
 
 .hero-btn-main {
@@ -525,6 +540,7 @@ section {
     display: flex;
     align-items: center;
     gap: 16px;
+    flex-wrap: wrap;
 }
 
 .avatar-group {
@@ -635,6 +651,13 @@ section {
     border-bottom: 1px solid var(--border-color);
     padding-bottom: 14px;
     margin-bottom: 24px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.booking-tabs::-webkit-scrollbar {
+    display: none;
 }
 
 .tab-btn {
@@ -650,6 +673,7 @@ section {
     padding-bottom: 10px;
     position: relative;
     transition: var(--transition);
+    white-space: nowrap;
 }
 
 .tab-btn i {
@@ -789,12 +813,14 @@ section {
     gap: 22px;
     overflow-x: auto;
     scroll-behavior: smooth;
-    scrollbar-width: none; /* Firefox */
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
     padding: 10px 4px 20px;
+    scroll-snap-type: x mandatory;
 }
 
 .destinations-carousel::-webkit-scrollbar {
-    display: none; /* Chrome/Safari */
+    display: none;
 }
 
 /* Destination Card */
@@ -808,6 +834,7 @@ section {
     cursor: pointer;
     box-shadow: var(--shadow-md);
     transition: var(--transition);
+    scroll-snap-align: start;
 }
 
 .destination-card:hover {
@@ -1433,7 +1460,6 @@ section {
     display: flex;
     align-items: flex-start;
     gap: 10px;
-
 }
 
 .contact-info-list i {
@@ -1462,6 +1488,7 @@ section {
     display: flex;
     align-items: center;
     gap: 12px;
+    flex-wrap: wrap;
 }
 
 .pay-badge {
@@ -1489,8 +1516,8 @@ section {
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(7, 26, 65, 0.6);
-    backdrop-filter: blur(4px);
+    background: rgba(7, 26, 65, 0.65);
+    backdrop-filter: blur(5px);
     z-index: 2000;
     display: flex;
     align-items: center;
@@ -1498,7 +1525,7 @@ section {
     opacity: 0;
     visibility: hidden;
     transition: var(--transition);
-    padding: 20px;
+    padding: 16px;
 }
 
 .modal-backdrop.active {
@@ -1510,12 +1537,14 @@ section {
     background: var(--white);
     border-radius: var(--radius-lg);
     width: 100%;
-    max-width: 550px;
-    padding: 32px;
+    max-width: 520px;
+    padding: 28px 24px;
     position: relative;
     box-shadow: var(--shadow-lg);
     transform: translateY(20px);
     transition: var(--transition);
+    max-height: 90vh;
+    overflow-y: auto;
 }
 
 .modal-backdrop.active .modal-content {
@@ -1524,8 +1553,8 @@ section {
 
 .modal-close-btn {
     position: absolute;
-    top: 16px;
-    right: 18px;
+    top: 14px;
+    right: 16px;
     font-size: 26px;
     background: none;
     border: none;
@@ -1547,18 +1576,19 @@ section {
     display: flex;
     flex-direction: column;
     gap: 10px;
+    max-width: calc(100vw - 48px);
 }
 
 .toast {
     background: var(--dark-navy);
     color: var(--white);
-    padding: 14px 22px;
+    padding: 14px 20px;
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-lg);
     display: flex;
     align-items: center;
     gap: 12px;
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 500;
     animation: toastIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
 }
@@ -1566,6 +1596,7 @@ section {
 .toast-icon {
     color: var(--success-green);
     font-size: 18px;
+    flex-shrink: 0;
 }
 
 @keyframes toastIn {
@@ -1574,9 +1605,14 @@ section {
 }
 
 /* --------------------------------------------------------------------------
-   12. RESPONSIVE DESIGN (TABLETS & MOBILE)
+   12. COMPREHENSIVE RESPONSIVE MEDIA QUERIES
    -------------------------------------------------------------------------- */
-@media (max-width: 1100px) {
+
+/* Large Tablets & Laptops (Max Width: 1150px) */
+@media (max-width: 1150px) {
+    .container {
+        padding: 0 20px;
+    }
     .destinations-carousel {
         flex-wrap: nowrap;
     }
@@ -1585,65 +1621,130 @@ section {
         flex: 0 0 220px;
     }
     .deals-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 300px 1fr;
+        gap: 20px;
     }
-    .deal-promo-card {
-        min-height: 260px;
+    .deal-cards-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
     }
     .testimonials-newsletter-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 300px;
+        gap: 20px;
+    }
+    .footer-grid {
+        grid-template-columns: 1.2fr repeat(3, 1fr) 1fr;
+        gap: 24px;
     }
 }
 
-@media (max-width: 900px) {
+/* Tablets (Max Width: 992px) */
+@media (max-width: 992px) {
+    .top-bar-container {
+        padding: 0 16px;
+    }
+    .promo-items {
+        gap: 16px 24px;
+        font-size: 12px;
+    }
     .hero-container {
         flex-direction: column;
         align-items: flex-start;
-        gap: 40px;
+        gap: 36px;
+    }
+    .hero-content {
+        max-width: 100%;
     }
     .hero-headline {
-        font-size: 40px;
+        font-size: 42px;
     }
     .script-highlight {
-        font-size: 52px;
+        font-size: 56px;
     }
     .hero-offer-card {
         right: 0;
         align-self: center;
+        width: 100%;
+        max-width: 320px;
+        animation: none;
     }
     .form-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
     }
     .search-btn-group {
-        grid-column: span 2;
+        grid-column: span 3;
+    }
+    .deals-grid {
+        grid-template-columns: 1fr;
+    }
+    .deal-promo-card {
+        min-height: 240px;
+        padding: 30px 24px;
     }
     .deal-cards-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .testimonials-newsletter-grid {
         grid-template-columns: 1fr;
     }
     .testimonials-wrapper {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(3, 1fr);
     }
     .footer-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+    }
+    .brand-col {
+        grid-column: span 3;
+    }
+    .footer-desc {
+        max-width: 100%;
     }
 }
 
+/* Mobile Devices & Small Tablets (Max Width: 768px) */
 @media (max-width: 768px) {
+    .top-bar {
+        padding: 7px 0;
+    }
     .promo-items {
-        gap: 14px;
+        gap: 8px 16px;
         font-size: 11.5px;
     }
+    
+    /* Mobile Navigation Drawer */
+    .navbar-container {
+        height: 70px;
+    }
+    .brand-name {
+        font-size: 20px;
+    }
+    .brand-tagline {
+        font-size: 9.5px;
+    }
+    .logo-icon-wrapper {
+        width: 38px;
+        height: 38px;
+    }
+    .logo-plane {
+        font-size: 17px;
+    }
+    
     .nav-menu {
         position: fixed;
-        top: 78px;
+        top: 70px;
         left: -100%;
         width: 100%;
-        height: calc(100vh - 78px);
+        height: calc(100vh - 70px);
         background-color: var(--white);
         flex-direction: column;
-        padding: 40px 24px;
+        justify-content: flex-start;
+        padding: 30px 24px;
         transition: var(--transition);
-        box-shadow: var(--shadow-md);
+        box-shadow: var(--shadow-lg);
+        overflow-y: auto;
+        z-index: 1050;
     }
     .nav-menu.active {
         left: 0;
@@ -1651,11 +1752,28 @@ section {
     .nav-list {
         flex-direction: column;
         align-items: flex-start;
-        gap: 20px;
+        gap: 16px;
+        width: 100%;
+    }
+    .nav-item {
         width: 100%;
     }
     .nav-link {
-        font-size: 18px;
+        font-size: 17px;
+        font-weight: 600;
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    .nav-link.active::after {
+        display: none;
+    }
+    .nav-actions {
+        gap: 8px;
+    }
+    .nav-book-btn {
+        display: none; /* Hide top header book button on mobile, available in drawer/hero */
     }
     .hamburger {
         display: flex;
@@ -1669,34 +1787,149 @@ section {
     .hamburger.active span:nth-child(3) {
         transform: translateY(-8.5px) rotate(-45deg);
     }
+
+    /* Mobile Hero */
+    .hero-section {
+        padding: 40px 0 80px;
+        min-height: auto;
+    }
     .hero-headline {
-        font-size: 32px;
+        font-size: 34px;
+        letter-spacing: -0.5px;
     }
     .script-highlight {
-        font-size: 44px;
+        font-size: 46px;
+    }
+    .hero-subheadline {
+        font-size: 14.5px;
+        margin-bottom: 24px;
+    }
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+    .hero-btn-main, .hero-btn-alt {
+        width: 100%;
+    }
+    .trust-indicator {
+        justify-content: flex-start;
+    }
+
+    /* Mobile Search Widget */
+    .booking-section {
+        margin-top: -45px;
+        margin-bottom: 40px;
     }
     .booking-card {
-        padding: 20px;
+        padding: 20px 16px;
+        border-radius: var(--radius-md);
     }
     .booking-tabs {
         gap: 16px;
-        overflow-x: auto;
+        padding-bottom: 12px;
+        margin-bottom: 18px;
+    }
+    .tab-btn {
+        font-size: 14px;
+        padding-bottom: 6px;
     }
     .form-grid {
         grid-template-columns: 1fr;
+        gap: 12px;
     }
     .search-btn-group {
         grid-column: span 1;
+        min-width: 100%;
     }
+    .search-submit-btn {
+        height: 48px;
+    }
+
+    /* Mobile Section Headers */
+    .section-title {
+        font-size: 24px;
+    }
+    .view-all-link {
+        font-size: 14px;
+    }
+    .carousel-btn {
+        display: none; /* Swipe natively on touch screens */
+    }
+    .destinations-carousel {
+        padding: 6px 0 16px;
+        gap: 14px;
+    }
+    .destination-card {
+        min-width: 200px;
+        flex: 0 0 200px;
+        height: 310px;
+    }
+
+    /* Mobile Deals */
+    .deal-promo-card {
+        padding: 24px 20px;
+    }
+    .promo-title {
+        font-size: 26px;
+    }
+    .deal-cards-wrapper {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    /* Mobile Benefits Strip */
     .benefits-strip {
-        flex-direction: column;
-        align-items: flex-start;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        padding: 20px 16px;
     }
+
+    /* Mobile Testimonials */
+    .testimonials-wrapper {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    /* Mobile Footer */
     .footer-grid {
         grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .brand-col {
+        grid-column: span 1;
     }
     .footer-bottom-container {
         flex-direction: column;
+        gap: 12px;
         text-align: center;
+    }
+    .payment-methods {
+        justify-content: center;
+    }
+}
+
+/* Extra Small Mobile Devices (Max Width: 480px) */
+@media (max-width: 480px) {
+    .promo-items {
+        justify-content: center;
+    }
+    .hero-headline {
+        font-size: 29px;
+    }
+    .script-highlight {
+        font-size: 40px;
+    }
+    .benefits-strip {
+        grid-template-columns: 1fr;
+    }
+    .toast-container {
+        right: 12px;
+        left: 12px;
+        bottom: 16px;
+    }
+    .modal-content {
+        padding: 22px 18px;
     }
 }

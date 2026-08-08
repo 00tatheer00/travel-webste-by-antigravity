@@ -41,9 +41,10 @@ function initNavbar() {
             document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
         });
 
-        // Close mobile menu when clicking nav links
-        navLinks.forEach(link => {
-            link.addEventListener('click', () => {
+        // Close mobile menu when clicking nav links or buttons
+        const closeMenuElements = navMenu.querySelectorAll('a, button');
+        closeMenuElements.forEach(elem => {
+            elem.addEventListener('click', () => {
                 hamburgerBtn.classList.remove('active');
                 navMenu.classList.remove('active');
                 document.body.style.overflow = '';
