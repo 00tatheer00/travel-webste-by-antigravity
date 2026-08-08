@@ -3,13 +3,751 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
+    <title>Travelora - Explore More. Worry Less.</title>
+    <meta name="description" content="Discover amazing places at exclusive prices with Travelora. Book flights, hotels, packages, and activities worldwide with 24/7 customer support.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
-    <h1>Hello Coding</h1>
-    <p>Tatheer is teaching Github</p>
 
+    <!-- ==========================================
+         1. TOP PROMO BAR
+    =========================================== -->
+    <div class="top-bar">
+        <div class="container top-bar-container">
+            <div class="promo-items">
+                <span class="promo-item"><i class="fa-solid fa-plane"></i> Free cancellation</span>
+                <span class="promo-item"><i class="fa-solid fa-trophy"></i> Best price guarantee</span>
+                <span class="promo-item"><i class="fa-solid fa-credit-card"></i> Secure booking</span>
+                <span class="promo-item"><i class="fa-solid fa-headset"></i> 24/7 Customer support</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         2. MAIN NAVBAR
+    =========================================== -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <!-- Brand Logo -->
+            <a href="#" class="brand-logo" id="brandLogo">
+                <div class="logo-icon-wrapper">
+                    <i class="fa-solid fa-plane-departure logo-plane"></i>
+                    <i class="fa-solid fa-earth-americas logo-globe"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">Travelora</span>
+                    <span class="brand-tagline">Explore More. Worry Less.</span>
+                </div>
+            </a>
+
+            <!-- Nav Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#destinations" class="nav-link">Destinations</a></li>
+                    <li class="nav-item"><a href="#packages" class="nav-link">Packages</a></li>
+                    <li class="nav-item"><a href="#hotels" class="nav-link">Hotels</a></li>
+                    <li class="nav-item"><a href="#flights" class="nav-link">Flights</a></li>
+                    <li class="nav-item"><a href="#blog" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Nav Actions (Right) -->
+            <div class="nav-actions">
+                <button class="icon-btn search-btn-trigger" title="Search" id="navSearchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="icon-btn wishlist-btn-trigger" title="Wishlist" id="navWishlistBtn">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+                <button class="icon-btn user-btn-trigger" title="Account" id="navUserBtn">
+                    <i class="fa-regular fa-user"></i>
+                </button>
+                <a href="#booking" class="btn btn-primary nav-book-btn">
+                    <i class="fa-solid fa-paper-plane"></i> Book Now
+                </a>
+
+                <!-- Mobile Hamburger Toggle -->
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- ==========================================
+             3. HERO SECTION
+        =========================================== -->
+        <section class="hero-section" id="home">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <!-- Left Hero Content -->
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <svg class="flight-path-svg" width="60" height="24" viewBox="0 0 60 24" fill="none">
+                            <path d="M2 18 C 20 4, 40 24, 58 6" stroke="#0B5BEA" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+                        </svg>
+                        <i class="fa-solid fa-plane flight-icon-badge"></i>
+                    </div>
+                    
+                    <h1 class="hero-headline">
+                        Explore the World<br>
+                        Create <span class="script-highlight">Memories
+                            <svg class="swoosh-underline" viewBox="0 0 200 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 12 Q 100 22, 195 6" stroke="#F15A4A" stroke-width="4" stroke-linecap="round"/>
+                            </svg>
+                        </span>
+                    </h1>
+
+                    <p class="hero-subheadline">
+                        Discover amazing places at exclusive prices and unforgettable experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#destinations" class="btn btn-primary hero-btn-main">
+                            Explore Destinations <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#packages" class="btn btn-secondary hero-btn-alt">
+                            View Packages
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicator -->
+                    <div class="trust-indicator">
+                        <div class="avatar-group">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Traveler" class="avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Traveler" class="avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Traveler" class="avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Traveler" class="avatar">
+                        </div>
+                        <span class="trust-text">Trusted by <strong>250,000+</strong> happy travelers</span>
+                    </div>
+                </div>
+
+                <!-- Right Floating Special Offer Card -->
+                <div class="hero-offer-card">
+                    <div class="offer-badge"><i class="fa-solid fa-star"></i> Special Offer</div>
+                    <span class="offer-text-light">Get up to</span>
+                    <div class="offer-discount">30% OFF</div>
+                    <span class="offer-subtext">On all bookings</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. FLOATING SEARCH / BOOKING PANEL
+        =========================================== -->
+        <section class="booking-section" id="booking">
+            <div class="container">
+                <div class="booking-card">
+                    <!-- Booking Tabs -->
+                    <div class="booking-tabs" role="tablist">
+                        <button class="tab-btn active" data-tab="flights" role="tab">
+                            <i class="fa-solid fa-plane"></i> Flights
+                        </button>
+                        <button class="tab-btn" data-tab="hotels" role="tab">
+                            <i class="fa-solid fa-hotel"></i> Hotels
+                        </button>
+                        <button class="tab-btn" data-tab="packages" role="tab">
+                            <i class="fa-solid fa-suitcase"></i> Packages
+                        </button>
+                        <button class="tab-btn" data-tab="activities" role="tab">
+                            <i class="fa-solid fa-ferris-wheel"></i> Activities
+                        </button>
+                    </div>
+
+                    <!-- Search Form -->
+                    <form class="search-form" id="searchForm">
+                        <div class="form-grid">
+                            <!-- Field 1: From -->
+                            <div class="form-group">
+                                <label for="searchFrom" class="form-label">From</label>
+                                <div class="input-icon-wrapper">
+                                    <i class="fa-solid fa-location-dot field-icon"></i>
+                                    <input type="text" id="searchFrom" class="form-input" value="New York (NYC)" required placeholder="Origin City">
+                                </div>
+                            </div>
+
+                            <!-- Field 2: To -->
+                            <div class="form-group">
+                                <label for="searchTo" class="form-label">To</label>
+                                <div class="input-icon-wrapper">
+                                    <i class="fa-solid fa-location-dot field-icon"></i>
+                                    <input type="text" id="searchTo" class="form-input" value="Paris, France" required placeholder="Destination City">
+                                </div>
+                            </div>
+
+                            <!-- Field 3: Check-in -->
+                            <div class="form-group">
+                                <label for="checkInDate" class="form-label">Check-in</label>
+                                <div class="input-icon-wrapper">
+                                    <i class="fa-solid fa-calendar-days field-icon"></i>
+                                    <input type="text" id="checkInDate" class="form-input date-input" value="May 20, 2024" required placeholder="Date">
+                                </div>
+                            </div>
+
+                            <!-- Field 4: Check-out -->
+                            <div class="form-group">
+                                <label for="checkOutDate" class="form-label">Check-out</label>
+                                <div class="input-icon-wrapper">
+                                    <i class="fa-solid fa-calendar-days field-icon"></i>
+                                    <input type="text" id="checkOutDate" class="form-input date-input" value="May 27, 2024" required placeholder="Date">
+                                </div>
+                            </div>
+
+                            <!-- Field 5: Travelers -->
+                            <div class="form-group">
+                                <label for="travelersInput" class="form-label">Travelers</label>
+                                <div class="input-icon-wrapper">
+                                    <i class="fa-solid fa-user-group field-icon"></i>
+                                    <input type="text" id="travelersInput" class="form-input" value="2 Adults, 1 Child" required placeholder="Guests / Travelers">
+                                </div>
+                            </div>
+
+                            <!-- Field 6: Search Button -->
+                            <div class="form-group search-btn-group">
+                                <button type="submit" class="btn btn-primary search-submit-btn" id="searchSubmitBtn">
+                                    <span>Search Now</span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. POPULAR DESTINATIONS
+        =========================================== -->
+        <section class="destinations-section" id="destinations">
+            <div class="container">
+                <div class="section-header">
+                    <div class="header-left">
+                        <h2 class="section-title">
+                            Popular Destinations
+                            <svg class="deco-plane-svg" width="36" height="24" viewBox="0 0 36 24" fill="none">
+                                <path d="M2 18 C 12 6, 24 18, 34 4" stroke="#0B5BEA" stroke-width="2" stroke-dasharray="3 3"/>
+                                <path d="M30 2 L35 4 L33 9 Z" fill="#0B5BEA"/>
+                            </svg>
+                        </h2>
+                    </div>
+                    <a href="#destinations" class="view-all-link" id="viewAllDestinations">
+                        View All Destinations <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Carousel Wrapper -->
+                <div class="carousel-wrapper">
+                    <button class="carousel-btn prev-btn" id="destPrevBtn" aria-label="Previous destination">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next-btn" id="destNextBtn" aria-label="Next destination">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                    <div class="destinations-carousel" id="destinationsCarousel">
+                        <!-- Card 1: Paris -->
+                        <div class="destination-card" data-title="Paris, France" data-price="499">
+                            <div class="card-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Paris, France" class="card-img" loading="lazy">
+                                <span class="discount-tag badge-coral">-30%</span>
+                                <button class="fav-heart-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                                <div class="card-overlay">
+                                    <div class="card-details">
+                                        <h3 class="card-title">Paris, France</h3>
+                                        <div class="card-meta">
+                                            <span class="card-price">Starting from $499</span>
+                                            <div class="card-rating">
+                                                <i class="fa-solid fa-star"></i>
+                                                <span class="rating-score">4.8</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Bali -->
+                        <div class="destination-card" data-title="Bali, Indonesia" data-price="599">
+                            <div class="card-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Bali, Indonesia" class="card-img" loading="lazy">
+                                <span class="discount-tag badge-green">-25%</span>
+                                <button class="fav-heart-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                                <div class="card-overlay">
+                                    <div class="card-details">
+                                        <h3 class="card-title">Bali, Indonesia</h3>
+                                        <div class="card-meta">
+                                            <span class="card-price">Starting from $599</span>
+                                            <div class="card-rating">
+                                                <i class="fa-solid fa-star"></i>
+                                                <span class="rating-score">4.7</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Dubai -->
+                        <div class="destination-card" data-title="Dubai, UAE" data-price="899">
+                            <div class="card-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai, UAE" class="card-img" loading="lazy">
+                                <span class="discount-tag badge-purple">-20%</span>
+                                <button class="fav-heart-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                                <div class="card-overlay">
+                                    <div class="card-details">
+                                        <h3 class="card-title">Dubai, UAE</h3>
+                                        <div class="card-meta">
+                                            <span class="card-price">Starting from $899</span>
+                                            <div class="card-rating">
+                                                <i class="fa-solid fa-star"></i>
+                                                <span class="rating-score">4.9</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: Maldives -->
+                        <div class="destination-card" data-title="Maldives" data-price="799">
+                            <div class="card-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Maldives" class="card-img" loading="lazy">
+                                <span class="discount-tag badge-coral">-35%</span>
+                                <button class="fav-heart-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                                <div class="card-overlay">
+                                    <div class="card-details">
+                                        <h3 class="card-title">Maldives</h3>
+                                        <div class="card-meta">
+                                            <span class="card-price">Starting from $799</span>
+                                            <div class="card-rating">
+                                                <i class="fa-solid fa-star"></i>
+                                                <span class="rating-score">4.9</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5: Switzerland -->
+                        <div class="destination-card" data-title="Switzerland" data-price="899">
+                            <div class="card-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=800&q=80" alt="Switzerland" class="card-img" loading="lazy">
+                                <span class="discount-tag badge-blue">-25%</span>
+                                <button class="fav-heart-btn" title="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+                                <div class="card-overlay">
+                                    <div class="card-details">
+                                        <h3 class="card-title">Switzerland</h3>
+                                        <div class="card-meta">
+                                            <span class="card-price">Starting from $899</span>
+                                            <div class="card-rating">
+                                                <i class="fa-solid fa-star"></i>
+                                                <span class="rating-score">4.8</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             6. TOP DEALS SECTION
+        =========================================== -->
+        <section class="deals-section" id="packages">
+            <div class="container">
+                <div class="deals-grid">
+                    <!-- Left Blue Promotional Card -->
+                    <div class="deal-promo-card">
+                        <div class="promo-card-content">
+                            <h2 class="promo-title">
+                                Top Deals<br>This Week
+                            </h2>
+                            <p class="promo-subtitle">
+                                Limited time offers<br>Don't miss out!
+                            </p>
+                            <button class="btn btn-light grab-deals-btn" id="grabDealsBtn">
+                                Grab Deals <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                        <div class="promo-graphic-wrapper">
+                            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=80" alt="3D Airplane & Globe" class="promo-graphic-img">
+                            <div class="globe-badge-icon">
+                                <i class="fa-solid fa-earth-americas"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right 3 Compact Travel Package Cards -->
+                    <div class="deal-cards-wrapper">
+                        <!-- Package 1: Greece Tour -->
+                        <div class="package-card">
+                            <div class="pkg-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=600&q=80" alt="Greece Tour" class="pkg-img" loading="lazy">
+                                <span class="pkg-badge badge-blue">Best Seller</span>
+                            </div>
+                            <div class="pkg-info">
+                                <h3 class="pkg-title">Greece Tour</h3>
+                                <div class="pkg-duration">
+                                    <i class="fa-regular fa-clock"></i> 5 Days / 4 Nights
+                                </div>
+                                <div class="pkg-pricing">
+                                    <span class="old-price">$899</span>
+                                    <span class="current-price">$629</span>
+                                </div>
+                                <button class="view-details-btn" data-package="Greece Tour" data-price="629">
+                                    View Details <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Package 2: Thailand Escape -->
+                        <div class="package-card">
+                            <div class="pkg-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=600&q=80" alt="Thailand Escape" class="pkg-img" loading="lazy">
+                                <span class="pkg-badge badge-coral">Hot Deal</span>
+                            </div>
+                            <div class="pkg-info">
+                                <h3 class="pkg-title">Thailand Escape</h3>
+                                <div class="pkg-duration">
+                                    <i class="fa-regular fa-clock"></i> 6 Days / 5 Nights
+                                </div>
+                                <div class="pkg-pricing">
+                                    <span class="old-price">$749</span>
+                                    <span class="current-price">$529</span>
+                                </div>
+                                <button class="view-details-btn" data-package="Thailand Escape" data-price="529">
+                                    View Details <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Package 3: Japan Discovery -->
+                        <div class="package-card">
+                            <div class="pkg-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=80" alt="Japan Discovery" class="pkg-img" loading="lazy">
+                                <span class="pkg-badge badge-purple">New Offer</span>
+                            </div>
+                            <div class="pkg-info">
+                                <h3 class="pkg-title">Japan Discovery</h3>
+                                <div class="pkg-duration">
+                                    <i class="fa-regular fa-clock"></i> 7 Days / 6 Nights
+                                </div>
+                                <div class="pkg-pricing">
+                                    <span class="old-price">$1299</span>
+                                    <span class="current-price">$899</span>
+                                </div>
+                                <button class="view-details-btn" data-package="Japan Discovery" data-price="899">
+                                    View Details <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             7. BENEFITS / TRUST FEATURES
+        =========================================== -->
+        <section class="benefits-section">
+            <div class="container">
+                <div class="benefits-strip">
+                    <!-- Feature 1 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon-box bg-gold-light">
+                            <i class="fa-solid fa-award icon-gold"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h4 class="benefit-title">Best Price</h4>
+                            <p class="benefit-desc">Guarantee</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon-box bg-green-light">
+                            <i class="fa-solid fa-headset icon-green"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h4 class="benefit-title">24/7 Support</h4>
+                            <p class="benefit-desc">We are here</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon-box bg-red-light">
+                            <i class="fa-solid fa-shield-halved icon-red"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h4 class="benefit-title">Secure Booking</h4>
+                            <p class="benefit-desc">100% safe</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon-box bg-emerald-light">
+                            <i class="fa-solid fa-rotate-left icon-emerald"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h4 class="benefit-title">Easy Cancellation</h4>
+                            <p class="benefit-desc">Hassle-free</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon-box bg-purple-light">
+                            <i class="fa-solid fa-building-circle-check icon-purple"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h4 class="benefit-title">Handpicked Hotels</h4>
+                            <p class="benefit-desc">Top Rated</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             8. TESTIMONIALS & NEWSLETTER
+        =========================================== -->
+        <section class="testimonials-newsletter-section" id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        What Our Travelers Say
+                        <svg class="deco-plane-svg" width="36" height="24" viewBox="0 0 36 24" fill="none">
+                            <path d="M2 18 C 12 6, 24 18, 34 4" stroke="#0B5BEA" stroke-width="2" stroke-dasharray="3 3"/>
+                            <path d="M30 2 L35 4 L33 9 Z" fill="#0B5BEA"/>
+                        </svg>
+                    </h2>
+                </div>
+
+                <div class="testimonials-newsletter-grid">
+                    <!-- Left: 3 Testimonial Cards -->
+                    <div class="testimonials-wrapper">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="review-text">
+                                Travelora made our vacation absolutely perfect! Best service and great deals!
+                            </p>
+                            <div class="reviewer-meta">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Sophia Williams" class="reviewer-avatar">
+                                <div class="reviewer-info">
+                                    <h4 class="reviewer-name">Sophia Williams</h4>
+                                    <div class="reviewer-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="review-text">
+                                Amazing experience and very easy booking process. Highly recommend!
+                            </p>
+                            <div class="reviewer-meta">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="James Anderson" class="reviewer-avatar">
+                                <div class="reviewer-info">
+                                    <h4 class="reviewer-name">James Anderson</h4>
+                                    <div class="reviewer-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="review-text">
+                                Customer support was awesome and our trip was unforgettable!
+                            </p>
+                            <div class="reviewer-meta">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Olivia Martinez" class="reviewer-avatar">
+                                <div class="reviewer-info">
+                                    <h4 class="reviewer-name">Olivia Martinez</h4>
+                                    <div class="reviewer-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Newsletter Card -->
+                    <div class="newsletter-card">
+                        <div class="newsletter-bg-overlay"></div>
+                        <div class="newsletter-content">
+                            <h3 class="newsletter-title">Get Exclusive Offers & Travel Inspiration</h3>
+                            <p class="newsletter-subtitle">Subscribe to our newsletter</p>
+
+                            <form class="newsletter-form" id="newsletterForm">
+                                <div class="newsletter-input-group">
+                                    <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="Enter your email" required>
+                                    <button type="submit" class="newsletter-submit-btn" aria-label="Subscribe">
+                                        <i class="fa-solid fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         9. FOOTER
+    =========================================== -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: Brand Info -->
+                    <div class="footer-col brand-col">
+                        <a href="#" class="brand-logo footer-logo">
+                            <div class="logo-icon-wrapper">
+                                <i class="fa-solid fa-plane-departure logo-plane"></i>
+                                <i class="fa-solid fa-earth-americas logo-globe"></i>
+                            </div>
+                            <div class="logo-text">
+                                <span class="brand-name">Travelora</span>
+                                <span class="brand-tagline">Explore More. Worry Less.</span>
+                            </div>
+                        </a>
+                        <p class="footer-desc">
+                            Your trusted travel partner for unforgettable journeys.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Company -->
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Company</h4>
+                        <ul class="footer-links">
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Support -->
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Support</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Booking Help</a></li>
+                            <li><a href="#">Returns</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Top Destinations -->
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Top Destinations</h4>
+                        <ul class="footer-links">
+                            <li><a href="#destinations">Europe</a></li>
+                            <li><a href="#destinations">Asia</a></li>
+                            <li><a href="#destinations">America</a></li>
+                            <li><a href="#destinations">Africa</a></li>
+                            <li><a href="#destinations">Australia</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 5: Contact Us -->
+                    <div class="footer-col contact-col">
+                        <h4 class="footer-heading">Contact Us</h4>
+                        <ul class="contact-info-list">
+                            <li><i class="fa-solid fa-phone"></i> +1 (800) 123-4567</li>
+                            <li><i class="fa-solid fa-envelope"></i> info@travelora.com</li>
+                            <li><i class="fa-solid fa-location-dot"></i> 123 Traveler Street,<br>New York, USA</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <div class="copyright-text">
+                    &copy; 2024 Travelora. All rights reserved.
+                </div>
+                <div class="payment-methods">
+                    <span class="pay-badge" title="VISA"><i class="fa-brands fa-cc-visa"></i> VISA</span>
+                    <span class="pay-badge" title="Mastercard"><i class="fa-brands fa-cc-mastercard"></i> Mastercard</span>
+                    <span class="pay-badge" title="PayPal"><i class="fa-brands fa-cc-paypal"></i> PayPal</span>
+                    <span class="pay-badge" title="Apple Pay"><i class="fa-brands fa-apple-pay"></i> Apple Pay</span>
+                    <span class="pay-badge" title="Google Pay"><i class="fa-brands fa-google-pay"></i> Google Pay</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         INTERACTIVE MODAL / DIALOG POPUP
+    =========================================== -->
+    <div class="modal-backdrop" id="modalBackdrop">
+        <div class="modal-content" id="modalContent">
+            <button class="modal-close-btn" id="modalCloseBtn">&times;</button>
+            <div id="modalBody">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
 </body>
 </html>
